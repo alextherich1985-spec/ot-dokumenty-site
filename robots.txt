@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ot-dokumenty.ru/sitemap.xml
